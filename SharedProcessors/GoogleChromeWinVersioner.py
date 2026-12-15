@@ -76,7 +76,7 @@ class GoogleChromeWinVersioner(Processor):
         sevenzip_path = self.env.get('sevenzip_path', sevenzip_default_path)
         if not(os.path.isfile(sevenzip_path) and os.access(sevenzip_path, os.X_OK)):
             raise ProcessorError(
-                f"GoogleChromeWinVersioner: Can't find 7z at `{self.env['sevenzip_path']}` Have you installed 7z?: `brew install p7zip`"
+                f"GoogleChromeWinVersioner: Can't find 7z at `{sevenzip_path}` Have you installed 7z?: `brew install p7zip`"
             )
         exe_path = self.env.get('exe_path', self.env.get('pathname'))
         preserve_paths = self.env.get('preserve_paths', 'True')
@@ -92,7 +92,7 @@ class GoogleChromeWinVersioner(Processor):
         extract_path = "%s/%s" % (working_directory, extract_directory)
 
         self.output("Extracting: %s" % exe_path)
-        cmd = [sevenzip_default_path, extract_flag, '-y', '-o%s' % extract_path , exe_path]
+        cmd = [sevenzip_path, extract_flag, '-y', '-o%s' % extract_path , exe_path]
 
         if ignore_pattern:
             cmd.append('-x!%s' % ignore_pattern)
