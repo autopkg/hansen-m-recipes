@@ -2,3 +2,6 @@
 requests
 pyyaml
 appdirs
+hachoir_core
+hachoir_metadata
+hachoir_parser
