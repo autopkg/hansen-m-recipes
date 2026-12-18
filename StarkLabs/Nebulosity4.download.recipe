@@ -16,7 +16,7 @@
         <string>https://www.stark-labs.com/downloads_files/Nebulosity4.dmg</string>
     </dict>
     <key>MinimumVersion</key>
-    <string>0.2.0</string>
+    <string>1.1</string>
     <key>Process</key>
     <array>
 		<dict>
