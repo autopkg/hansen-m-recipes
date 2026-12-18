@@ -16,7 +16,7 @@
         <string>(?P&lt;url&gt;https://julialang-s3.julialang.org/bin/mac/x64/[0-9.]+/julia-(?P&lt;version&gt;[0-9.]+)-mac64.dmg)</string>
     </dict>
     <key>MinimumVersion</key>
-    <string>0.2.9</string>
+    <string>0.4.1</string>
     <key>Process</key>
     <array>
         <dict>
