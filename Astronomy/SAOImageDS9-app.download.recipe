@@ -10,10 +10,10 @@
     <dict>
         <key>NAME</key>
         <string>SAOImageDS9-app</string>
-        <!-- other values for SAO_OS_KEY include macoshighsierra, macosxelcapitan -->
+        <comment>other values for SAO_OS_KEY include macoshighsierra, macosxelcapitan</comment>
         <key>SAO_OS_KEY</key>
         <string>macosbigsurx86</string>
-        <!-- leave SAO_REQUESTED_VERSION blank to pull the latest version -->
+        <comment>leave SAO_REQUESTED_VERSION blank to pull the latest version</comment>
         <key>SAO_REQUESTED_VERSION</key>
         <string></string>
         <key>SEARCH_URL</key>

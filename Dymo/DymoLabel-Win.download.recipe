@@ -14,7 +14,7 @@
         <string>https://www.dymo.com/compatibility-chart.html</string>
         <key>SEARCH_PATTERN</key>
         <string>(https.*DCDSetup([0-9].*).exe)</string>
-            <!--https://download.dymo.com/dymo/Software/DYMO%20Connect%201.4.2/DCDSetup1.4.2.82.exe -->
+        <comment>https://download.dymo.com/dymo/Software/DYMO%20Connect%201.4.2/DCDSetup1.4.2.82.exe</comment>
         <key>USER_AGENT</key>
         <string>Mozilla/5.0 (Windows NT 10.0; Win64; x64)</string>
     </dict>
