@@ -32,17 +32,6 @@
                 <string>(?P&lt;url&gt;%POLYCOMRPDESKTOP_DMG_REPATTERN%)</string>
             </dict>
         </dict>
-        <!-- <dict>
-            <key>Processor</key>
-            <string>URLTextSearcher</string>
-            <key>Arguments</key>
-            <dict>
-                <key>url</key>
-                <string>https://support.polycom.com%link%</string>
-                <key>re_pattern</key>
-                <string>(?P&lt;url&gt;%POLYCOMRPDESKTOP_DMG_REPATTERN%)</string>
-            </dict>
-        </dict> -->
         <dict>
             <key>Processor</key>
             <string>URLDownloader</string>

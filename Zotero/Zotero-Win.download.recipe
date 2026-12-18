@@ -15,11 +15,10 @@
 		<key>VERSION_SEARCH_PATTERN</key>
 		<string>"win32":"(?P&lt;version&gt;[0-9.]+)"</string>
 		<key>platform</key>
-		<!-- <string>win-x64</string> -->
 		<string>win32</string>
+		<comment>win-x64 to use 64 bit version</comment>
 		<key>DOWNLOAD_URL</key>
 		<string>https://www.zotero.org/download/client/dl?channel=release&amp;platform=</string>
-		<!--5.0.7/Zotero-5.0.7_setup.exe-->
 		<key>SEARCH_PATTERN</key>
 		<string>(?P&lt;exe&gt;download.zotero.org/standalone/(?P&lt;version&gt;[0-9.]+)/Zotero-[0-9.]+_setup\.exe)</string>
 	</dict>
