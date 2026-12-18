@@ -10,9 +10,7 @@
     <dict>
         <key>NAME</key>
         <string>iTunes</string>
-        <!--Downloads 64 bit version by default. Uncomment following win32 url or override to get 32bit version-->
-        <!--<key>DOWNLOAD_URL</key>
-        <string>https://www.apple.com/itunes/download/win32</string>-->
+        <comment>Downloads 64 bit version by default. https://www.apple.com/itunes/download/win32 32bit version</comment>
         <key>DOWNLOAD_URL</key>
         <string>https://www.apple.com/itunes/download/win64</string>
         <key>USER_AGENT</key>
