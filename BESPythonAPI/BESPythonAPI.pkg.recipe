@@ -34,20 +34,6 @@
                 <string>zip</string>
             </dict>
         </dict>
-        <!-- <dict>
-            <key>Processor</key>
-            <string>URLTextSearcher</string>
-            <key>Arguments</key>
-            <dict>
-                <key>result_output_var_name</key>
-                <string>pythonversion</string>
-                <key>url</key>
-                <string>https://raw.githubusercontent.com/autopkg/autopkg/master/.github/workflows/tests.yaml</string>
-                <key>re_pattern</key>
-                <string>python-version: ([0-9.]+)</string>
-
-            </dict>
-        </dict> -->
         <dict>
             <key>Processor</key>
             <string>URLTextSearcher</string>
