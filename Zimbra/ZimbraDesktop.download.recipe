@@ -16,7 +16,7 @@
         <string>(?P&lt;url&gt;https://files\.zimbra\.com/downloads/zxui/(?P&lt;version&gt;[\d\.]+)/Zimbra_Desktop_[\d\.]+_[0-9a-f_]+\.dmg)</string>
     </dict>
     <key>MinimumVersion</key>
-    <string>0.4.0</string>
+    <string>0.4.1</string>
     <key>Process</key>
     <array>
        <dict>
